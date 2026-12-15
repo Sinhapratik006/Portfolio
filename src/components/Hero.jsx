@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { IconMail, IconBrandGithub, IconBrandX } from "@tabler/icons-react";
+import { IconMail, IconBrandGithub, IconBrandX, IconFileText } from "@tabler/icons-react";
 
 const Hero = () => {
   return (
@@ -29,7 +29,13 @@ const Hero = () => {
         />
         <div className="mt-4">
           <h1 className="mb-2 text-4xl font-bold">Pratik Sinha</h1>
-          <p className="text-xl text-base-content/70">I code and build cool stuff!</p>
+          {/* The tagline fades out and "Full Stack Developer" fades in to replace it */}
+          <p className="grid text-xl text-base-content/70">
+            <span className="tagline-out col-start-1 row-start-1" aria-hidden="true">
+              I code and build cool stuff!
+            </span>
+            <span className="tagline-in col-start-1 row-start-1">Full Stack Developer</span>
+          </p>
         </div>
       </div>
 
@@ -52,6 +58,14 @@ const Hero = () => {
           className="btn btn-outline btn-sm"
         >
           <IconBrandX size={18} stroke={1.6} /> X
+        </a>
+        <a
+          href="https://drive.google.com/file/d/1_SRYnTXJTzxYsjtTlTzQOFHijchJUMtr/view?usp=drive_link"
+          target="_blank"
+          rel="noreferrer"
+          className="btn btn-outline btn-sm"
+        >
+          <IconFileText size={18} stroke={1.6} /> Resume
         </a>
       </div>
     </section>
