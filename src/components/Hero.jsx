@@ -3,34 +3,34 @@ import { IconMail, IconBrandGithub, IconBrandX, IconFileText } from "@tabler/ico
 
 const Hero = () => {
   return (
-    <section id="home" className="scroll-mt-20 pt-8 pb-12">
+    <section id="home" className="hero-section scroll-mt-20 pt-8 pb-12">
       {/* Banner */}
       {/* Shaped like the image (735 × 242) so the whole picture shows */}
-      <div className="relative aspect-735/242 w-full overflow-hidden rounded-box border border-base-300">
+      <div className="hero-banner relative aspect-735/242 w-full overflow-hidden rounded-box border border-base-300">
         <Image
           alt=""
           src="/icons/p3.jpeg"
           fill
           priority
-          sizes="(max-width: 768px) 100vw, 720px"
+          sizes="(max-width: 768px) 100vw, 1088px"
           className="object-cover"
         />
       </div>
 
       {/* Only the photo overlaps the banner; the name sits below it */}
-      <div className="px-4">
+      <div className="hero-intro px-4">
         <Image
           alt="Pratik Sinha"
           src="/icons/p2.jpg"
           width={96}
           height={96}
           priority
-          className="relative -mt-12 block h-24 w-24 rounded-full object-cover ring-4 ring-base-200"
+          className="hero-photo relative -mt-12 block h-24 w-24 rounded-full object-cover ring-4 ring-base-200"
         />
         <div className="mt-4">
           <h1 className="mb-2 text-4xl font-bold">Pratik Sinha</h1>
           {/* The tagline fades out and "Full Stack Developer" fades in to replace it */}
-          <p className="grid text-xl text-base-content/70">
+          <p className="tagline grid text-xl text-base-content/70">
             <span className="tagline-out col-start-1 row-start-1" aria-hidden="true">
               I code and build cool stuff!
             </span>
@@ -39,7 +39,7 @@ const Hero = () => {
         </div>
       </div>
 
-      <div className="mt-8 flex flex-wrap gap-3">
+      <div className="hero-actions mt-8 flex flex-wrap gap-3">
         <a href="mailto:sinhapratik0004@gmail.com" className="btn btn-primary btn-sm">
           <IconMail size={18} stroke={1.6} /> Get in touch
         </a>

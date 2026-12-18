@@ -9,9 +9,9 @@ import GitHubActivity from "@/components/GitHubActivity";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-base-300 text-base-content">
+    <div className="site-shell min-h-screen bg-base-300 text-base-content">
       <Navbar />
-      <main className="mx-auto max-w-3xl px-6">
+      <main className="site-container mx-auto px-6">
         <Hero />
         <About />
         <Projects />

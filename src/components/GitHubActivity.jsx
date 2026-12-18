@@ -159,7 +159,7 @@ const Calendar = ({ data }) => {
                       <span
                         key={day.date}
                         title={`${day.count} contribution${day.count === 1 ? "" : "s"} on ${formatDate(day.date)}`}
-                        className={`h-2.5 w-2.5 rounded-xs ${day.level === 0 ? "bg-base-300" : ""}`}
+                        className={`h-2.5 w-2.5 rounded-xs ${day.level === 0 ? "calendar-empty" : ""}`}
                         style={day.level ? { backgroundColor: LEVEL_COLORS[day.level] } : undefined}
                       />
                     ) : (
@@ -174,7 +174,7 @@ const Calendar = ({ data }) => {
 
         <div className="mt-3 flex items-center justify-end gap-1 text-xs text-base-content/50">
           Less
-          <span className="h-2.5 w-2.5 rounded-xs bg-base-300" />
+          <span className="h-2.5 w-2.5 rounded-xs calendar-empty" />
           {LEVEL_COLORS.slice(1).map((c) => (
             <span key={c} className="h-2.5 w-2.5 rounded-xs" style={{ backgroundColor: c }} />
           ))}

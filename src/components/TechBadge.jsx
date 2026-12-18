@@ -29,7 +29,7 @@ const ICONS = {
   vite: "vitejs/vitejs-original.svg",
 };
 
-// Logos that are black and would vanish on the dark theme.
+// Logos that are black and would vanish on dark themes.
 const INVERT_IN_DARK = new Set(["github", "next.js", "express"]);
 
 const CDN = "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/";
@@ -50,7 +50,7 @@ const TechBadge = ({ name, size = "sm" }) => {
           src={CDN + icon}
           alt=""
           loading="lazy"
-          className={`${iconSize} ${INVERT_IN_DARK.has(key) ? "in-data-[theme=dark]:invert" : ""}`}
+          className={`${iconSize} ${INVERT_IN_DARK.has(key) ? "dark:invert" : ""}`}
           onError={(e) => (e.currentTarget.style.display = "none")}
         />
       )}

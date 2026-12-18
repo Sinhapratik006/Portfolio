@@ -10,11 +10,11 @@ import TechBadge from "./TechBadge";
 //          to use it instead of the automatic screenshot of the live site.
 const projects = [
   {
-    title: "Portfolio",
-    description: "This site — built with Next.js, Tailwind CSS and daisyUI.",
-    tags: ["Next.js", "Tailwind", "daisyUI"],
+    title: "EasyWare",
+    description: "Tools for creators, coders and job hunters.",
+    tags: ["Next.js", "Tailwind", "TypeScript", "Node.js"],
     code: "https://github.com/Sinhapratik006",
-    live: "",
+    live: "https://easywaree.vercel.app/",
   },
   {
     title: "ApiTradeX",

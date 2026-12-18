@@ -10,8 +10,8 @@ const socials = [
 
 const Footer = () => {
   return (
-    <footer className="mt-12 border-t border-base-300 bg-base-200">
-      <div className="mx-auto flex max-w-3xl flex-col items-center justify-between gap-4 px-6 py-8 sm:flex-row">
+    <footer className="site-footer mt-12 border-t border-base-300 bg-base-200">
+      <div className="site-container mx-auto flex flex-col items-center justify-between gap-4 px-6 py-8 sm:flex-row">
         <p className="text-sm text-base-content/60">© {new Date().getFullYear()} Pratik Sinha</p>
         <nav className="flex gap-4">
           {socials.map(({ href, label, Icon }) => (
