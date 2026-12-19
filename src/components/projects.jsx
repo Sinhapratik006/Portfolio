@@ -13,32 +13,36 @@ const projects = [
     title: "EasyWare",
     description: "Tools for creators, coders and job hunters.",
     tags: ["Next.js", "Tailwind", "TypeScript", "Node.js"],
-    code: "https://github.com/Sinhapratik006",
+    code: "https://github.com/Sinhapratik006/EasyWare-",
     live: "https://easywaree.vercel.app/",
+    preview: "/previews/easyware.webp",
   },
   {
     title: "ApiTradeX",
     description:
       "GPU owners host open-weights models like Llama, Mistral, Qwen and DeepSeek on their own hardware and sell the capacity, routed to the cheapest healthy offer. Plus a marketplace to buy and sell API keys below face value.",
     tags: ["Next.js", "TypeScript", "Node.js", "PostgreSQL"],
-    code: "https://github.com/Sinhapratik006",
+    code: "https://github.com/Sinhapratik006/Survixo",
     live: "apitradex.com",
+    preview: "/previews/apitradex.webp",
   },
   {
-    title: "AeoGo",
+    title: "CrawlSite",
     description:
-      "AEOGo audits your site for answer engines, search engines and generative engines in one pass, finds everything that stops Google, ChatGPT and Perplexity from ranking and citing you, and writes the fixes. Then it keeps watching, automatically.",
+      "CrawlSite audits your site for answer engines, search engines and generative engines in one pass, finds everything that stops Google, ChatGPT and Perplexity from ranking and citing you, and writes the fixes. Then it keeps watching, automatically.",
     tags: ["Typescript", "Next.js", "Node.js", "PostgreSQL"],
-    code: "https://github.com/Sinhapratik006",
-    live: "https://aeogo.vercel.app/",
+    code: "https://github.com/Sinhapratik006/Aeogo",
+    live: "https://www.crawlsite.si/",
+    preview: "/previews/crawlsite.webp",
   },
   {
     title: "Redsheel",
     description:
       "We get you into the threads where people make up their minds.",
     tags: ["Next.js", "Tailwindcss"],
-    code: "https://github.com/Sinhapratik006",
+    code: "https://github.com/Sinhapratik006/Redsheel",
     live: "https://www.redsheel.com/",
+    preview: "/previews/redsheel.webp",
   },
 ];
 
