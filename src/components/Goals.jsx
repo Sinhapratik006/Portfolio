@@ -2,7 +2,7 @@ import { IconUsers, IconTrendingUp, IconRocket, IconPlane } from "@tabler/icons-
 
 // Edit this list as your goals change.
 const goals = [
-  { title: "Get ApiTradeX to 1,000 users", Icon: IconUsers },
+  { title: "Get ApiTradeX to 10,000 users", Icon: IconUsers },
   { title: "Get CrawlSite.si to $10k MRR", Icon: IconTrendingUp },
   { title: "Launch 5 new SaaS products", Icon: IconRocket },
   { title: "Take 1 international trip", Icon: IconPlane },
