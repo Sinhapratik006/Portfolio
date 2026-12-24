@@ -4,6 +4,42 @@
   themes: light --default, dark --prefersdark;
 }
 
+/* My dark mode colours (replaces daisyUI's built-in dark theme) */
+@plugin "daisyui/theme" {
+  name: "dark";
+  default: false;
+  prefersdark: true;
+  color-scheme: dark;
+  --color-base-100: #161616;
+  --color-base-200: #0f0f0f;
+  --color-base-300: #0f0f0f;
+  --color-base-content: #f5f5f5;
+  --color-primary: #f5f5f5;
+  --color-primary-content: #0f0f0f;
+  --color-secondary: #929292;
+  --color-secondary-content: #0f0f0f;
+  --color-accent: #16a34a;
+  --color-accent-content: #f5f5f5;
+  --color-neutral: #333333;
+  --color-neutral-content: #f5f5f5;
+  --color-info: #929292;
+  --color-info-content: #0f0f0f;
+  --color-success: #16a34a;
+  --color-success-content: #f5f5f5;
+  --color-warning: #fbbf24;
+  --color-warning-content: #0f0f0f;
+  --color-error: #ef4444;
+  --color-error-content: #f5f5f5;
+  --radius-selector: 2rem;
+  --radius-field: 0.5rem;
+  --radius-box: 1rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
 /* Themes based on my own projects. Fonts, shapes and layout are in themes.css. */
 @plugin "daisyui/theme" {
   name: "apitradex";

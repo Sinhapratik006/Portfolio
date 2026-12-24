@@ -2,6 +2,11 @@
    globals.css; this file adds each site's fonts, shapes, background and hero.
    These rules are outside any @layer, so they win over Tailwind's utilities. */
 
+/* Snowflake colour (components/Snowfall.jsx): white on dark themes, blue-grey on light ones */
+:root { --snow: #8ea3bb; }
+:root:is([data-theme="dark"], [data-theme="apitradex"], [data-theme="aeogo"]) { --snow: #ffffff; }
+:root[data-theme="easyware"] { --snow: #ffffff; }
+
 .site-container {
   max-width: var(--site-width, 48rem);
 }
@@ -37,6 +42,19 @@
     .hero-actions { grid-column: 1; grid-row: 2; }
     .hero-photo { margin-top: 0; }
   }
+}
+
+/* ---------- Dark: #0F0F0F page, #F5F5F5 text, #929292 secondary, #333 borders ---------- */
+:root[data-theme="dark"] {
+  --line: #333333;
+  --calendar-empty: #262626;
+
+  :is(.text-base-content\/50, .text-base-content\/60, .text-base-content\/70,
+      .text-base-content\/75, .text-base-content\/80) {
+    color: #929292;
+  }
+  .btn-outline { border-color: #333333; }
+  .btn-outline:hover { border-color: #f5f5f5; background: #f5f5f5; color: #0f0f0f; }
 }
 
 /* ---------- ApiTradeX: black terminal, hairlines, square corners ---------- */
