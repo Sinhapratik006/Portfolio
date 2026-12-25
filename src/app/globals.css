@@ -76,7 +76,7 @@
   --noise: 0;
 }
 @plugin "daisyui/theme" {
-  name: "aeogo";
+  name: "CrawlSite";
   default: false;
   prefersdark: false;
   color-scheme: dark;
@@ -179,7 +179,7 @@
 }
 
 /* dark: applies to every theme with a dark background */
-@custom-variant dark (&:where([data-theme="dark"] *, [data-theme="apitradex"] *, [data-theme="aeogo"] *));
+@custom-variant dark (&:where([data-theme="dark"] *, [data-theme="apitradex"] *, [data-theme="CrawlSite"] *));
 
 html {
   scroll-behavior: smooth;

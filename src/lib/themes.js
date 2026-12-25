@@ -4,7 +4,7 @@ export const themes = [
   { id: "light", label: "Light", hint: "Default" },
   { id: "dark", label: "Dark", hint: "Default" },
   { id: "apitradex", label: "ApiTradeX", hint: "Terminal" },
-  { id: "aeogo", label: "AeoGo", hint: "Midnight blue" },
+  { id: "CrawlSite", label: "CrawlSite", hint: "Midnight blue" },
   { id: "redsheel", label: "Redsheel", hint: "Warm paper" },
   { id: "easyware", label: "EasyWare", hint: "Comic book" },
 ];

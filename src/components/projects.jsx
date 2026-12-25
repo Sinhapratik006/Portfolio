@@ -31,7 +31,7 @@ const projects = [
     description:
       "CrawlSite audits your site for answer engines, search engines and generative engines in one pass, finds everything that stops Google, ChatGPT and Perplexity from ranking and citing you, and writes the fixes. Then it keeps watching, automatically.",
     tags: ["Typescript", "Next.js", "Node.js", "PostgreSQL"],
-    code: "https://github.com/Sinhapratik006/Aeogo",
+    code: "https://github.com/Sinhapratik006/CrawlSite",
     live: "https://www.crawlsite.si/",
     preview: "/previews/crawlsite.webp",
   },

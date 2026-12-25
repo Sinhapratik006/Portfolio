@@ -4,7 +4,7 @@
 
 /* Snowflake colour (components/Snowfall.jsx): white on dark themes, blue-grey on light ones */
 :root { --snow: #8ea3bb; }
-:root:is([data-theme="dark"], [data-theme="apitradex"], [data-theme="aeogo"]) { --snow: #ffffff; }
+:root:is([data-theme="dark"], [data-theme="apitradex"], [data-theme="CrawlSite"]) { --snow: #ffffff; }
 :root[data-theme="easyware"] { --snow: #ffffff; }
 
 .site-container {
@@ -18,7 +18,7 @@
   background-color: var(--calendar-empty, var(--color-base-300));
 }
 
-:root:is([data-theme="apitradex"], [data-theme="aeogo"], [data-theme="redsheel"], [data-theme="easyware"]) {
+:root:is([data-theme="apitradex"], [data-theme="CrawlSite"], [data-theme="redsheel"], [data-theme="easyware"]) {
   --site-width: 68rem;
 
   body { font-family: var(--body-font); }
@@ -87,8 +87,8 @@
   }
 }
 
-/* ---------- AeoGo: pure black, blue glow, soft rounded cards ---------- */
-:root[data-theme="aeogo"] {
+/* ---------- CrawlSite: pure black, blue glow, soft rounded cards ---------- */
+:root[data-theme="CrawlSite"] {
   --line: #26262a;
   --calendar-empty: #222226;
   --body-font: var(--font-geist), system-ui, sans-serif;
