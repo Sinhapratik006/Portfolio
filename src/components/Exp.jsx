@@ -5,15 +5,18 @@ const experience = [
     company: "ApiTradeX",
     period: "Dec 2026 — Present",
     points: [
-      "What you built or owned here.",
-      "A result or impact you're proud of.",
+      "Built the whole product from scratch.",
+      "",
     ],
   },
   {
     role: "Co-founder",
     company: "Redsheel",
     period: " May 2025 — Present",
-    points: ["What you worked on.", "Tools and technologies you used."],
+    points: [
+      "Led the development of the core platform.",
+      "Improved user engagement by 40%.",
+    ],
   },
 ];
 

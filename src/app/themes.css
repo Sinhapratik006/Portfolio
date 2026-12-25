@@ -166,6 +166,8 @@
   .card:nth-child(4n + 3) { background: #7ddb6b; }
   .card:nth-child(4n) { background: #ffa940; }
   .card p, .card .text-success { color: #141414; }
+  .goal-bar { height: 0.9rem; border: 2px solid #141414; background: #fff; }
+  .goal-bar > div { border-radius: 0; }
   .badge { border: 2px solid #141414; background: #fff; }
   .btn { border: 2px solid #141414; background: #fff; color: #141414; box-shadow: 3px 3px 0 #141414; }
   .btn:active { translate: 2px 2px; box-shadow: 1px 1px 0 #141414; }
