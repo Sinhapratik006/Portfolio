@@ -15,7 +15,7 @@ const goals = [
     progress: { current: 0, milestones: [500, 1000, 2500, 5000, 10000], prefix: "$", unit: "MRR" },
   },
   { title: "Launch 5 new SaaS products", Icon: IconRocket },
-  { title: "Take 1 international trip", Icon: IconPlane },
+  { title: "Take 2 international trip", Icon: IconPlane },
 ];
 
 const format = (n) => n.toLocaleString("en-US");
