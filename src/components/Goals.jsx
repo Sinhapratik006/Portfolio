@@ -7,7 +7,7 @@ const goals = [
   {
     title: "Get ApiTradeX to 10,000 users",
     Icon: IconUsers,
-    progress: { current: 45, milestones: [100, 500, 1000, 5000, 10000], unit: "users" },
+    progress: { current: 50, milestones: [100, 500, 1000, 5000, 10000], unit: "users" },
   },
   {
     title: "Get CrawlSite.si to $10k MRR",
